@@ -38,24 +38,30 @@ Larp renders the game and applies FSR upscaling. OptiScaler takes the upscaler i
 
 ### Follow-up playtest
 
-The player reported a fairly steady **30 FPS** before frame generation. The AMD Software driver overlay showed around **120 FPS** with frame generation enabled. VRAM use was about **18.8 GB**.
-
-- **Stutter** — Loading a new area could cause a pause of about **half a second**. Entering streets also caused stutters.
-- **Image quality** — The picture looked good overall. The player found ghosting less noticeable than with in-game frame generation or AMD Fluid Motion Frames (AFMF).
-- **Controls** — The game felt good when played with a controller.
-
-### PresentMon capture
-
-| Test condition | Result |
+| Metric | Player-reported result |
 | --- | --- |
-| GPU and driver | RX 7900 XTX, `32.0.32015.7029` |
+| Rendered frame rate | About **30 FPS**, generally steady |
+| Frame rate with XeMFG | About **120 FPS** on the AMD Software performance overlay |
+| Video memory usage | About **18.8 GB** |
+| Stutter | About **0.5 seconds** when loading a new area. Stutters also occurred when entering streets. |
+| Image quality | Good overall. The player saw less ghosting than with in-game frame generation or AMD Fluid Motion Frames (AFMF). |
+| Controller experience | Good overall |
+
+<details>
+<summary>Earlier test measured with PresentMon</summary>
+
+| Metric | Recorded result |
+| --- | --- |
+| Graphics card and driver | RX 7900 XTX, `32.0.32015.7029` |
 | Route | About 80 seconds of movement and camera turns in an open-world waterfront residential area |
-| Graphics | Xbox Series X profile, 3840×2160 output, borderless, FSR Performance |
-| Rendered FPS | **24.4 FPS**, averaged from Larp's one-second samples |
-| Displayed FPS | **89.9 FPS**, measured with PresentMon 2.6.1 display events |
-| Frame pacing | **32.0 ms** p99 display interval, with a longest interval of about **1.42 seconds** |
+| Graphics settings | Xbox Series X profile, 3840×2160 output, borderless fullscreen, FSR Performance |
+| Rendered frame rate | **24.4 FPS** on average, from Larp's one-second samples |
+| Displayed frame rate | **89.9 FPS**, from PresentMon 2.6.1 display events |
+| Time between displayed frames | **32.0 ms** at the 99th percentile. The longest gap was about **1.42 seconds**. |
 
 The analysis uses seconds 11–91 of the recording, after the opening map view. The window contains 79 rendered-FPS samples and 7,196 display records. Displayed FPS uses the elapsed time between the first and last display events. The measured ratio was about **3.69×**. The 4× mode ran during this test, and long-session stability remains unverified. FSR Performance was selected, and the resolution check covered the output size.
+
+</details>
 
 ## Restore or uninstall
 
