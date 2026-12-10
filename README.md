@@ -36,6 +36,16 @@ Larp renders the game and applies FSR upscaling. OptiScaler takes the upscaler i
 
 ## RX 7900 XTX benchmark
 
+### Follow-up playtest
+
+The player reported a fairly steady **30 FPS** before frame generation. The AMD Software driver overlay showed around **120 FPS** with frame generation enabled. VRAM use was about **18.8 GB**.
+
+- **Stutter** — Loading a new area could cause a pause of about **half a second**. Entering streets also caused stutters.
+- **Image quality** — The picture looked good overall. The player found ghosting less noticeable than with in-game frame generation or AMD Fluid Motion Frames (AFMF).
+- **Controls** — The game felt good when played with a controller.
+
+### PresentMon capture
+
 | Test condition | Result |
 | --- | --- |
 | GPU and driver | RX 7900 XTX, `32.0.32015.7029` |
