@@ -63,6 +63,18 @@ The analysis uses seconds 11–91 of the recording, after the opening map view. 
 
 </details>
 
+### Test PC configuration
+
+| Component | Configuration |
+| --- | --- |
+| CPU | Intel Raptor Lake-S, 24 cores (8 performance + 16 efficiency), 32 threads |
+| Graphics card | AMD Radeon RX 7900 XTX, 24 GB GDDR6 |
+| Graphics driver | 32.0.32015.7029 |
+| Memory | 32 GB DDR4-4000 (2 × 16 GB) |
+| Game and shader cache storage | SATA SSD |
+| Display | 3840×2160 at 160 Hz |
+| Operating system | Windows 11 Pro, build 26300 |
+
 ## Restore or uninstall
 
 To return to your original setup, use the original desktop shortcut. Progress made in the XeMFG copy is stored in its `data` directory. Back up that directory before removing the copy if you want to keep that progress. To uninstall, exit the game and remove the new copy and its desktop shortcut.
